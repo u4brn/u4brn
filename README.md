@@ -4,4 +4,4 @@
 - 🌱 Aprendendo: Python e algumas de suas bibliotecas
 - 📫 Para sugestões ou apontar bugs me contate-me no e-mail fixado no perfil
 - 😄 Pronomes: ele/dele
-- ⚡ Viciado em GMOD
+- ⚡ Viciado em Watch Dogs 2
